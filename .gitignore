@@ -1,0 +1,29 @@
+# Local secrets & environment files
+chatbot/secrets.php
+!chatbot/secrets.example.php
+secrets.php
+*.secret.php
+*.local.php
+.env
+.env.*
+!.env.example
+
+# Development scratch scripts & diagnostics
+scratch/
+
+# Temporary files, logs, and local backups
+*.log
+*.bak
+*.tmp
+*.temp
+*.orig
+*.swp
+*.swo
+*~
+backups/
+backup/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
